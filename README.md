@@ -1,2 +1,2 @@
-# Quiosque-OS-Level-Up-Wiki
-the wiki of quiosqueOS Level UP for developers
+# Hello Developer
+### This is the wiki for creating apps, personalize for the QuiosqueOS: Level UP sistem
